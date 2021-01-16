@@ -3,9 +3,7 @@ Welcome to the World-History wiki!
 <html>
     <head>
         <meta charset="utf-8">
-        <title>World War II</title>
-
-<style></style>
+        
 
 
 
