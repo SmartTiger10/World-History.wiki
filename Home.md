@@ -60,7 +60,7 @@ Welcome to the World-History wiki!
 <p>______________________________________________________________________________________________________________________________________________________</p>
 <h3>Adolf Hitler (1889-1945)</h3>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Hitler_portrait_crop.jpg"width="308" height="343">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Hitler_portrait_crop.jpg "width="308" height="343">
 
 
 
