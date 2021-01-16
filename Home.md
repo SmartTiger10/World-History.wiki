@@ -57,7 +57,7 @@ Welcome to the World-History wiki!
     The wanted more 'Lebensraum'(or living space) so that the could resettle farmers in occupied territorry and boost the economy.<li>
   Adolf Hitler wanted to take over europe.  
 </ol>
-<p>____________________________________________________________________________________________________________________________________________</p>
+<p>_________________________________________________________________________________________________________________________________________</p>
 <h3>Adolf Hitler (1889-1945)</h3>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Hitler_portrait_crop.jpg" width="80" height="100">
@@ -67,7 +67,7 @@ Welcome to the World-History wiki!
 
 <p>Adolf Hitler was a german politician who was the leader of the Nazi party. Hitler served in World war I and he hated the treaty of  versailles (the treaty that ended world war I). It made Germany take all the blame for the war, made germany drastically reduce the size if its armed forces, and banned germany from having an air force. Hitler forced President Hindiberg to make him chancellor.After Hindiberg died, Hitler named himself Führer
 (Leader) and became a dictator.  </p> 
-<p>__________________________________________________________________________________________________________________________________________</p>
+<p>________________________________________________________________________________________________________________________________________</p>
 
 <p>After Hitler took over Poland, he tuned his eyes on France.
 
