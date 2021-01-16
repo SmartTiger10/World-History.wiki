@@ -57,7 +57,7 @@ Welcome to the World-History wiki!
     The wanted more 'Lebensraum'(or living space) so that the could resettle farmers in occupied territorry and boost the economy.<li>
   Adolf Hitler wanted to take over europe.  
 </ol>
-<p>_________________________________________________________________________________________________________________________________________</p>
+<p>________________________________________________________________________________________________________________________________________</p>
 <h3>Adolf Hitler (1889-1945)</h3>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Hitler_portrait_crop.jpg" width="80" height="100">
